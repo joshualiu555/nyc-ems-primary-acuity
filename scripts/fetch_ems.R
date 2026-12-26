@@ -11,7 +11,7 @@ ems <- read_csv(
       "incident_datetime >= '2024-01-01T00:00:00' AND incident_datetime < '2025-01-01T00:00:00'",
       reserved = TRUE
     ),
-    "&$group=zipcode, final_severity_level_code",
-    "&$limit=50000"
+    "&$group=zipcode,final_severity_level_code",
+    "&$limit=5000"
   )
 )
