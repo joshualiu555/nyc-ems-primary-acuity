@@ -6,7 +6,6 @@ primary_care <- read_csv(
 ) |>
   select(
     zipcode = ZCTA5CE20,
-    delayed_care = peradultdelayedcare,
     no_usual_care = peradultnousualsourcecare
   ) |>
   arrange(zipcode)

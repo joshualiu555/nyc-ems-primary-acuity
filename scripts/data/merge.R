@@ -16,7 +16,7 @@ primary_care <- read_csv(
   )
 
 merged <- ems |>
-  complete(zipcode, final_call_type, fill = list(total_calls = 0)) |>
+  complete(zipcode, call_type, fill = list(total_calls = 0)) |>
   left_join(census, by = "zipcode") |>
   left_join(primary_care, by = "zipcode") |>
   drop_na() |>

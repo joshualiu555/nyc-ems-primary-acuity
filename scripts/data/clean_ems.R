@@ -23,6 +23,7 @@ ems <- ems |>
     !is.na(final_call_type),
     str_detect(zipcode, "^[0-9]{5}$")
   ) |> 
-  arrange(zipcode, final_call_type)
+  arrange(zipcode, final_call_type) |> 
+  rename(call_type = final_call_type)
 
 write_csv(ems, "data/clean/ems.csv")
